@@ -1,0 +1,9 @@
+{
+  "n_genes_tested": 21778,
+  "n_significant_deseq2_fdr_lt_0_05": 4931,
+  "n_strong_up_in_spaceflight_fdr_lt_0_05_lfc_ge_1": 442,
+  "n_strong_down_in_spaceflight_fdr_lt_0_05_lfc_le_neg1": 292,
+  "n_significant_welch_ttest_fdr_lt_0_05": 3367,
+  "n_overlap_significant_deseq2_and_ttest": 3269,
+  "correlation_deseq2_vs_ttest_log2fc": 0.8405534213487666
+}

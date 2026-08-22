@@ -1,0 +1,13 @@
+sample,radiation_label,microgravity_label,radiation,microgravity,interaction
+N38_1Gy_Nday3_1,proton,1G on Earth,1.0,0.0,0.0
+N38_1Gy_Nday3_2,proton,1G on Earth,1.0,0.0,0.0
+N38_1Gy_Nday3_3,proton,1G on Earth,1.0,0.0,0.0
+N38_1Gy_SMd3_1,proton,uG by 3D clinostat,1.0,1.0,1.0
+N38_1Gy_SMd3_2,proton,uG by 3D clinostat,1.0,1.0,1.0
+N38_1Gy_SMd3_3,proton,uG by 3D clinostat,1.0,1.0,1.0
+N38_Non_day3_1,non-irradiated,1G on Earth,0.0,0.0,0.0
+N38_Non_day3_2,non-irradiated,1G on Earth,0.0,0.0,0.0
+N38_Non_day3_3,non-irradiated,1G on Earth,0.0,0.0,0.0
+N38_SMday3_1,non-irradiated,uG by 3D clinostat,0.0,1.0,0.0
+N38_SMday3_2,non-irradiated,uG by 3D clinostat,0.0,1.0,0.0
+N38_SMday3_3,non-irradiated,uG by 3D clinostat,0.0,1.0,0.0

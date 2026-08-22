@@ -1,0 +1,7 @@
+library,effect,nes_correlation_with_flight,shared_fdr_lt_0_25_pathways,shared_same_sign_fraction
+GO_Biological_Process_2023,radiation,-0.137305795776011,0,
+GO_Biological_Process_2023,microgravity,0.07628529340841433,0,
+GO_Biological_Process_2023,interaction,0.09494291945270679,0,
+Reactome_2022,radiation,-0.10922141423791666,0,
+Reactome_2022,microgravity,0.22362407409532697,0,
+Reactome_2022,interaction,-0.0036507804915408186,0,

@@ -1,0 +1,21 @@
+effect,Term,NES,FDR,n_overlap_genes_in_osd104
+radiation,Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,1.7356795963779243,0.4274025838899421,165
+radiation,Mitochondrial Translation Initiation R-HSA-5368286,1.7378190194127094,0.49117173188549734,82
+radiation,GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,1.6377052753885952,0.5295486399552206,97
+radiation,Cap-dependent Translation Initiation R-HSA-72737,1.6416909369035326,0.5419311205909895,104
+radiation,Translation Initiation Complex Formation R-HSA-72649,1.627465619544178,0.548400454445611,51
+microgravity,Eukaryotic Translation Elongation R-HSA-156842,-2.057195702882988,0.0,80
+microgravity,Peptide Chain Elongation R-HSA-156902,-2.048494968031979,0.0,76
+microgravity,Eukaryotic Translation Termination R-HSA-72764,-2.027383942121927,0.0,80
+microgravity,Cap-dependent Translation Initiation R-HSA-72737,-1.9623460165958957,0.0026236078815322483,104
+microgravity,Selenocysteine Synthesis R-HSA-2408557,-1.9594311105454112,0.003148329457838698,79
+microgravity,Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956,-1.9494124971732867,0.002623607881532248,82
+microgravity,Formation Of A Pool Of Free 40S Subunits R-HSA-72689,-1.9478208905890761,0.00224880675559907,87
+microgravity,L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827,-1.9369783811884485,0.001967705911149186,96
+microgravity,GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706,-1.9367153195959321,0.0017490719210214987,97
+microgravity,Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012,-1.9242364584033604,0.0026236078815322483,87
+interaction,Dopamine Neurotransmitter Release Cycle R-HSA-212676,1.4804592231965112,1.0,23
+interaction,Paracetamol ADME R-HSA-9753281,1.464787881478532,1.0,19
+interaction,Caspase Activation Via Extrinsic Apoptotic Signaling Pathway R-HSA-5357769,1.452068460083536,1.0,23
+interaction,Neurotransmitter Release Cycle R-HSA-112310,1.4447292722124754,1.0,45
+interaction,Basigin Interactions R-HSA-210991,1.4243550481494585,1.0,24
