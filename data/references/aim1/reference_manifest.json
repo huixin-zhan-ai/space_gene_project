@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-08-27T17:55:04.239386+00:00",
+  "sources": {
+    "pathways": "Enrichr mouse libraries retrieved through gseapy",
+    "orthologs": "https://www.ensembl.org/biomart/martservice"
+  },
+  "files": [
+    {
+      "filename": "Reactome_2022.mouse.gmt",
+      "bytes": 774644,
+      "sha256": "2da38615694d7576726235b63632cbc2b8737b68127ad3bc3dc7e728b06026c5"
+    },
+    {
+      "filename": "GO_Biological_Process_2023.mouse.gmt",
+      "bytes": 1432811,
+      "sha256": "de47c290ac29c898c2b08c9113b414af562bbeb7cfb036f26cba9a2ef4535076"
+    },
+    {
+      "filename": "ensembl_human_mouse_orthologs.tsv",
+      "bytes": 3660467,
+      "sha256": "3a5ed8e2ac9c8732dd7a26a8310bf1003d8e36f0def9852f3de04a639defc016"
+    }
+  ]
+}

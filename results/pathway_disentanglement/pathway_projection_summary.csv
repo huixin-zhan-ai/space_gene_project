@@ -1,7 +1,7 @@
-library,effect,nes_correlation_with_flight,shared_fdr_lt_0_25_pathways,shared_same_sign_fraction
-GO_Biological_Process_2023,radiation,-0.137305795776011,0,
-GO_Biological_Process_2023,microgravity,0.07628529340841433,0,
-GO_Biological_Process_2023,interaction,0.09494291945270679,0,
-Reactome_2022,radiation,-0.10922141423791666,0,
-Reactome_2022,microgravity,0.22362407409532697,0,
-Reactome_2022,interaction,-0.0036507804915408186,0,
+library,effect,n_common_pathways,all_pathway_correlation,shared_sig_pathways_fdr_lt_0_25,shared_sig_same_sign_fraction,weighted_signed_projection
+Reactome_2022,radiation,1256,-0.11159866416383955,0,,-0.060978826657595235
+Reactome_2022,microgravity,1256,0.23338679851750507,1,0.0,0.2235262200194617
+Reactome_2022,interaction,1256,-0.005519317215177555,0,,-0.021982290089769974
+GO_Biological_Process_2023,radiation,2956,-0.13900918510331445,0,,-0.15191595284405757
+GO_Biological_Process_2023,microgravity,2956,0.08371382709644437,0,,0.0646016609167642
+GO_Biological_Process_2023,interaction,2956,0.0959777349311972,0,,0.10263913541258299

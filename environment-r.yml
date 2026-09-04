@@ -1,0 +1,7 @@
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - r-base=4.4.3
+  - bioconductor-limma=3.62.1
+  - bioconductor-edger=4.4.0

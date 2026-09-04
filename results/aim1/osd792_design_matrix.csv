@@ -1,0 +1,13 @@
+"sample","radiation","microgravity","interaction"
+"N38_1Gy_Nday3_1",1,0,0
+"N38_1Gy_Nday3_2",1,0,0
+"N38_1Gy_Nday3_3",1,0,0
+"N38_1Gy_SMd3_1",1,1,1
+"N38_1Gy_SMd3_2",1,1,1
+"N38_1Gy_SMd3_3",1,1,1
+"N38_Non_day3_1",0,0,0
+"N38_Non_day3_2",0,0,0
+"N38_Non_day3_3",0,0,0
+"N38_SMday3_1",0,1,0
+"N38_SMday3_2",0,1,0
+"N38_SMday3_3",0,1,0

@@ -11,14 +11,14 @@ from statsmodels.stats.multitest import multipletests
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data" / "raw"
+DATA_DIR = ROOT / "data" / "osd104" / "processed"
 RESULTS_DIR = ROOT / "results"
 FIGURES_DIR = ROOT / "figures"
 DOCS_DIR = ROOT / "docs"
 
-SAMPLE_TABLE_PATH = DATA_DIR / "GLDS-104_rna_seq_SampleTable.csv"
-NORMALIZED_COUNTS_PATH = DATA_DIR / "GLDS-104_rna_seq_Normalized_Counts.csv"
-DESEQ_RESULTS_PATH = DATA_DIR / "GLDS-104_rna_seq_differential_expression.csv"
+SAMPLE_TABLE_PATH = DATA_DIR / "GLDS-104_rna_seq_SampleTable_GLbulkRNAseq.csv"
+NORMALIZED_COUNTS_PATH = DATA_DIR / "GLDS-104_rna_seq_Normalized_Counts_GLbulkRNAseq.csv"
+DESEQ_RESULTS_PATH = DATA_DIR / "GLDS-104_rna_seq_differential_expression_GLbulkRNAseq.csv"
 
 SPACEFLIGHT_LABEL = "Space.Flight"
 GROUND_LABEL = "Ground.Control"

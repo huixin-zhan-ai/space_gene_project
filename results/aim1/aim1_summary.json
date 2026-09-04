@@ -1,0 +1,37 @@
+{
+  "gene_classifications": {
+    "non-responsive": 14389,
+    "microgravity-dominant": 202,
+    "radiation-dominant": 130,
+    "interaction-dominant": 3
+  },
+  "weighted_decomposition_r2": 0.0293519317902754,
+  "decomposition_genes": 14330,
+  "osd545_one_to_one_ortholog_genes": 14816,
+  "osd545_osd792_comparable_genes": 9918,
+  "osd545_osd792_gene_effect_concordance": {
+    "radiation": {
+      "pearson_correlation": 0.0018992156810118837,
+      "same_direction_fraction": 0.4906231094978826
+    },
+    "microgravity": {
+      "pearson_correlation": 0.07032148548874971,
+      "same_direction_fraction": 0.5386166565839887
+    },
+    "interaction": {
+      "pearson_correlation": 0.06183939425087542,
+      "same_direction_fraction": 0.5339786247227264
+    }
+  },
+  "osd545_osd792_pathway_nes_correlations": {
+    "Reactome_2022__radiation": -0.1960486868384619,
+    "Reactome_2022__microgravity": -0.19064226442644006,
+    "Reactome_2022__interaction": 0.04447886764585772,
+    "GO_Biological_Process_2023__radiation": -0.044311905796862325,
+    "GO_Biological_Process_2023__microgravity": 0.004000720979550615,
+    "GO_Biological_Process_2023__interaction": 0.053594994030856304
+  },
+  "gsea_permutations": 1000,
+  "decomposition_permutations": 2000,
+  "seed": 42
+}

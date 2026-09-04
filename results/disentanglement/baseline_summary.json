@@ -2,5 +2,7 @@
   "osd545_arrays": 4,
   "osd792_radiation_signature_genes": 0,
   "osd792_microgravity_signature_genes": 53,
-  "osd792_interaction_signature_genes": 0
+  "osd792_interaction_signature_genes": 0,
+  "osd545_annotated_genes": 40946,
+  "osd545_osd792_shared_genes": 11450
 }

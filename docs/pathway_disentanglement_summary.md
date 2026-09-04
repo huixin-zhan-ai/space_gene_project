@@ -2,80 +2,68 @@
 
 ## Major Conclusions
 
-- Pathway-level analysis is now implemented and runnable on top of the existing disentanglement baseline.
-- This upgrade is more stable than the gene-level transfer because it compares ranked pathway programs rather than noisy single genes.
-- The strongest pathway-level agreement with real flight appears for `microgravity` in `Reactome_2022`, with NES correlation `0.224`.
-- In practice, the best transfer is `microgravity -> OSD-104 flight` on `Reactome_2022` (correlation `0.224`), which is noticeably stronger than the earlier gene-level microgravity correlation (`-0.040`).
-- Even after moving to pathways, overlap between statistically significant pathways in `OSD-792` and `OSD-104` remains limited. That means pathway-level disentanglement is more interpretable and more reviewer-friendly, but the current biological transfer is still partial rather than strong.
-- `OSD-104` flight remains dominated by epithelial/keratinization-type programs, while `OSD-792` microgravity is dominated more by translation and extracellular/morphogenesis programs. This mismatch likely reflects tissue/context differences as much as true space biology.
+- This upgrade moves disentanglement from gene-level effects to preranked GSEA using `Reactome_2022` and `GO_Biological_Process_2023`.
+- In Reactome, the `OSD-792 microgravity` to `OSD-104 flight` pathway correlation is `0.233`, compared with the gene-level value of `-0.041`.
+- Coordinated pathway trends can be more stable and interpretable than direct single-gene overlap.
+- The radiation axis does not show strong pathway-level transfer; the interaction axis is also weaker than the microgravity axis.
+- OSD-104 flight is dominated by keratinization and epithelial-like programs, whereas OSD-792 microgravity emphasizes translation and ribosome suppression, indicating substantial tissue-specific signal.
+- The supported conclusion is partial pathway-level transfer, especially for microgravity-like programs, rather than complete causal separation of radiation and microgravity.
 
-## Quantitative Summary
+## Gene-Level vs Pathway-Level
 
-- `GO_Biological_Process_2023` / `interaction`: NES correlation with flight = 0.095, shared FDR < 0.25 pathways = 0
-- `GO_Biological_Process_2023` / `microgravity`: NES correlation with flight = 0.076, shared FDR < 0.25 pathways = 0
-- `GO_Biological_Process_2023` / `radiation`: NES correlation with flight = -0.137, shared FDR < 0.25 pathways = 0
-- `Reactome_2022` / `microgravity`: NES correlation with flight = 0.224, shared FDR < 0.25 pathways = 0
-- `Reactome_2022` / `interaction`: NES correlation with flight = -0.004, shared FDR < 0.25 pathways = 0
-- `Reactome_2022` / `radiation`: NES correlation with flight = -0.109, shared FDR < 0.25 pathways = 0
+- `radiation`: gene-level correlation = -0.095, pathway-level Reactome correlation = -0.112, weighted signed projection = -0.061
+- `microgravity`: gene-level correlation = -0.041, pathway-level Reactome correlation = 0.233, weighted signed projection = 0.224
+- `interaction`: gene-level correlation = 0.075, pathway-level Reactome correlation = -0.006, weighted signed projection = -0.022
 
-## Top Reactome Pathways In OSD-792 Microgravity
+## Top OSD-792 Microgravity Pathways
 
-- `Peptide Chain Elongation R-HSA-156902`: NES = -2.054, FDR = 0.000e+00
-- `Eukaryotic Translation Termination R-HSA-72764`: NES = -2.032, FDR = 1.163e-03
-- `Eukaryotic Translation Elongation R-HSA-156842`: NES = -2.038, FDR = 1.744e-03
-- `GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706`: NES = -1.952, FDR = 2.990e-03
-- `Cap-dependent Translation Initiation R-HSA-72737`: NES = -1.967, FDR = 3.489e-03
-- `Formation Of A Pool Of Free 40S Subunits R-HSA-72689`: NES = -1.954, FDR = 3.489e-03
-- `Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956`: NES = -1.939, FDR = 3.489e-03
-- `L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827`: NES = -1.941, FDR = 3.925e-03
+- `Eukaryotic Translation Termination R-HSA-72764`: NES = -2.027, FDR = 0.000e+00
+- `Peptide Chain Elongation R-HSA-156902`: NES = -2.048, FDR = 0.000e+00
+- `Eukaryotic Translation Elongation R-HSA-156842`: NES = -2.057, FDR = 0.000e+00
+- `GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706`: NES = -1.937, FDR = 1.749e-03
+- `L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827`: NES = -1.937, FDR = 1.968e-03
+- `Formation Of A Pool Of Free 40S Subunits R-HSA-72689`: NES = -1.948, FDR = 2.249e-03
+- `Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956`: NES = -1.949, FDR = 2.624e-03
+- `Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012`: NES = -1.924, FDR = 2.624e-03
 
-## Top GO Biological Process Pathways In OSD-792 Microgravity
+## Top OSD-104 Flight Pathways
 
-- `Cytoplasmic Translation (GO:0002181)`: NES = -1.967, FDR = 4.823e-02
-- `Lymphocyte Chemotaxis (GO:0048247)`: NES = 1.958, FDR = 1.209e-01
-- `Central Nervous System Neuron Differentiation (GO:0021953)`: NES = 1.904, FDR = 1.447e-01
-- `Positive Regulation Of Osteoblast Differentiation (GO:0045669)`: NES = 1.875, FDR = 1.641e-01
-- `Regulation Of Osteoblast Differentiation (GO:0045667)`: NES = 1.862, FDR = 1.652e-01
-- `Regulation Of MAP Kinase Activity (GO:0043405)`: NES = 1.853, FDR = 1.667e-01
-- `Positive Regulation Of Morphogenesis Of An Epithelium (GO:1905332)`: NES = 1.806, FDR = 3.088e-01
-- `Integrin-Mediated Signaling Pathway (GO:0007229)`: NES = 1.765, FDR = 4.427e-01
+- `Keratinization R-HSA-6805567`: NES = 2.520, FDR = 0.000e+00
+- `Formation Of Cornified Envelope R-HSA-6809371`: NES = 1.957, FDR = 7.054e-03
+- `Plasma Lipoprotein Remodeling R-HSA-8963899`: NES = 1.923, FDR = 1.176e-02
+- `Plasma Lipoprotein Assembly R-HSA-8963898`: NES = 1.904, FDR = 1.587e-02
+- `Aspirin ADME R-HSA-9749641`: NES = 1.846, FDR = 3.598e-02
+- `p130Cas Linkage To MAPK Signaling For Integrins R-HSA-372708`: NES = 1.804, FDR = 5.895e-02
+- `GRB2:SOS Provides Linkage To MAPK Signaling For Integrins R-HSA-354194`: NES = 1.807, FDR = 6.466e-02
+- `Bile Acid And Bile Salt Metabolism R-HSA-194068`: NES = 1.775, FDR = 7.211e-02
 
-## Top Reactome Pathways In OSD-104 Flight
+## Sample-Level Pathway Scores In OSD-104
 
-- `Keratinization R-HSA-6805567`: NES = 2.487, FDR = 0.000e+00
-- `Formation Of Cornified Envelope R-HSA-6809371`: NES = 1.908, FDR = 2.170e-02
-- `Aspirin ADME R-HSA-9749641`: NES = 1.918, FDR = 2.190e-02
-- `Plasma Lipoprotein Remodeling R-HSA-8963899`: NES = 1.924, FDR = 2.698e-02
-- `GRB2:SOS Provides Linkage To MAPK Signaling For Integrins R-HSA-354194`: NES = 1.823, FDR = 6.608e-02
-- `Plasma Lipoprotein Assembly R-HSA-8963898`: NES = 1.828, FDR = 7.226e-02
-- `Sulfur Amino Acid Metabolism R-HSA-1614635`: NES = 1.765, FDR = 9.173e-02
-- `p130Cas Linkage To MAPK Signaling For Integrins R-HSA-372708`: NES = 1.770, FDR = 9.462e-02
-
-## Why This Upgrade Is Better
-
-- Pathways aggregate weak but coordinated gene shifts, so the signal is less noisy than single-gene overlap.
-- Cross-dataset comparison is more defensible at the pathway/program level than at the individual-gene level, especially across different tissues and perturbation systems.
-- This framing is easier to explain to reviewers: the main question becomes whether radiation-like or microgravity-like biological programs transfer, not whether the exact same genes recur.
+- `interaction` Reactome score: ground mean = -0.090, flight mean = 0.090, delta = 0.180, Welch p = 0.254
+- `microgravity` Reactome score: ground mean = -0.166, flight mean = 0.166, delta = 0.332, Welch p = 0.681
+- `radiation` Reactome score: ground mean = 0.299, flight mean = -0.299, delta = -0.597, Welch p = 0.254
 
 ## Methods And Steps
 
-- Loaded the existing factorial coefficient table from `OSD-792` and the processed flight-vs-ground differential expression table from `OSD-104`.
-- Built four preranked gene lists: `radiation`, `microgravity`, `interaction`, and `flight`.
-- Ran preranked GSEA with `gseapy` on two public pathway libraries: `GO_Biological_Process_2023` and `Reactome_2022`.
-- Compared the resulting pathway NES values across datasets to measure whether each disentangled axis resembles the real flight response at the pathway level.
-- Exported all GSEA tables, NES comparison tables, and summary figures.
+- Read the existing `OSD-792` factorial gene-effect table and the `OSD-104` flight-vs-ground differential expression table.
+- Collapsed duplicate gene symbols by keeping the strongest absolute effect per symbol and converted symbols to uppercase to match Enrichr mouse pathway libraries.
+- Ran preranked GSEA for `radiation`, `microgravity`, `interaction`, and `flight` rankings with `Reactome_2022` and `GO_Biological_Process_2023`.
+- Compared pathway NES vectors between each `OSD-792` effect and the `OSD-104` flight axis.
+- Built sample-level `OSD-104` Reactome signature scores from the top `OSD-792` pathways, using signed pathway activity averaged across member genes in z-scored expression space.
 
 ## Output Files
 
 - `docs/pathway_disentanglement_summary.md`
+- `results/pathway_disentanglement/all_gsea_results.csv`
 - `results/pathway_disentanglement/pathway_projection_summary.csv`
-- `results/pathway_disentanglement/go_biological_process_2023_flight_vs_factorial_nes_comparison.csv`
-- `results/pathway_disentanglement/reactome_2022_flight_vs_factorial_nes_comparison.csv`
-- `figures/pathway_disentanglement/pathway_nes_correlations.png`
-- `figures/pathway_disentanglement/top_reactome_pathways_microgravity_vs_flight.png`
+- `results/pathway_disentanglement/osd104_selected_reactome_pathways.csv`
+- `results/pathway_disentanglement/osd104_reactome_effect_scores.csv`
+- `figures/pathway_disentanglement/pathway_projection_correlations.png`
+- `figures/pathway_disentanglement/reactome_flight_vs_osd792_effects.png`
+- `figures/pathway_disentanglement/osd104_reactome_effect_scores.png`
 
 ## Interpretation Boundary
 
-- This is a real improvement over the gene-level baseline, but it still does not justify claiming full causal separation of flight into radiation and microgravity components.
-- The strongest evidence now supports a pathway-level, partially transferable microgravity-like axis, not a complete two-factor decomposition of `OSD-104`.
-- The next high-value step is ortholog-aware and pathway-level consensus across `OSD-545` and `OSD-792`, rather than staying at single genes.
+- Pathway-level analysis improves interpretability and cross-dataset stability, but it does not eliminate the underlying tissue mismatch.
+- `OSD-545` remains suitable for exploratory pathway analysis now that the GEO probe annotation is available, but its lack of replication limits inference.
+- The next high-value upgrade is ortholog-aware pathway consensus and GSEA leading-edge overlap rather than returning to single-gene thresholding.

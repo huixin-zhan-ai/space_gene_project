@@ -1,5 +1,5 @@
 {
-  "best_library": "Reactome_2022",
-  "best_effect": "microgravity",
-  "best_correlation": 0.22362407409532697
+  "primary_library": "Reactome_2022",
+  "microgravity_pathway_correlation": 0.23338679851750507,
+  "n_selected_pathways": 20
 }
