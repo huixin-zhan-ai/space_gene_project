@@ -123,7 +123,7 @@ The repository contains derived CSV/JSON results and PNG figures for the three e
 - No pathways are jointly significant at FDR < 0.25 between OSD-104 flight and any OSD-792 effect in the reported comparisons.
 - The main interpretation supported so far is a partially transferable microgravity-like pathway axis, not a validated causal decomposition of flight biology.
 
-## Gap analysis: repository versus funded scope (updated 2026-08-27)
+## Gap analysis: repository versus funded scope (updated 2026-09-30)
 
 | Requirement | Current evidence | Status at review |
 |---|---|---|
@@ -133,13 +133,13 @@ The repository contains derived CSV/JSON results and PNG figures for the three e
 | OSD-545 supportive validation | Probe/gene effects, one-to-one ortholog mapping, pathway consensus | Complete at the descriptive level permitted by the unreplicated design |
 | Atlas classifications with effect sizes/FDR | `results/aim1/disentanglement_atlas_*` | Aim 1 complete |
 | OSD-104 decomposition coefficients | Weighted joint model with 2,000-permutation intervals and null tests | Aim 1 complete |
-| Terrestrial perturbation panel | No panel inventory or outputs found | Not started in current repo |
-| Cosine-similarity ranking | No implementation/output found | Not started |
-| Joint regression and residual biology | No implementation/output found | Not started |
-| Biomarker shortlist | No final cross-reference shortlist found | Not started |
+| Terrestrial perturbation panel | Five validated signatures spanning unloading, aging, radiation, hypoxia, and oxidative stress | Aim 2 panel complete; secondary cross-tissue/cell references remain explicitly qualified |
+| Cosine-similarity ranking | Full five-reference gene and GO/Reactome comparisons with coverage and direction metrics | Aim 2 complete |
+| Joint regression and residual biology | Weighted flight/residual models, 1,000 gene-resampling stability iterations, and leave-one-reference-out checks | Aim 2 complete at descriptive level |
+| Pathway and biomarker shortlists | Ranked pathway table plus 30-gene discovery shortlist with multi-reference, pathway, and keratin/epithelial filters | Aim 2 complete; experimental validation remains future work |
 | BulkFormer embeddings | No implementation/output found | Not started |
 | LOO-CV linear probe and gene-space comparison | No implementation/output found | Not started |
-| Reproducible fresh-clone setup | Python requirements, pinned Conda/Micromamba R recipe, acquisition programs/manifests, frozen references, R session record | Implemented for Aim 1 |
+| Reproducible fresh-clone setup | Python requirements, pinned Conda/Micromamba R recipe, acquisition programs/manifests, frozen references, R session record | Implemented for Aims 1 and 2 |
 | Public release/preprint/conference/final report | No corresponding artifacts found | Future deliverables |
 
 ## Scientific and implementation guardrails
@@ -147,10 +147,10 @@ The repository contains derived CSV/JSON results and PNG figures for the three e
 - Treat the present analyses as exploratory baselines, not proof that real flight has been causally separated into radiation and microgravity.
 - Cross-study comparisons span major context differences, especially N38 hypothalamic cells versus soleus muscle, and in OSD-545 also species/technology differences. Pathway- and ortholog-aware consensus is more defensible than direct single-gene transfer.
 - Do not overstate OSD-545 because its public matrix has no within-condition replication.
-- Investigate the strong epithelial/keratin signature and the OSD-104 outlier before promoting biomarkers.
+- Preserve the completed epithelial/keratin and OSD-104 outlier sensitivity results when revising the biomarker shortlist.
 - Distinguish OSDR accession names from legacy GLDS identifiers in filenames and documentation to prevent dataset mix-ups.
 - Preserve provenance for every downloaded input and record metadata-selection/exclusion rules for the Aim 2 reference panel.
-- The proposal specifies limma for Aim 1, while the present baseline uses vectorized OLS on log2 normalized counts. This is a method gap to resolve, not merely a naming difference.
+- Aim 1 and Aim 2 replicated count contrasts use edgeR filtering, TMM normalization, and limma-voom; OSD-545 remains a separately labeled descriptive microarray analysis because it lacks replication.
 - Confidence intervals, permutation strategy, cross-validation splits, preprocessing choices, and leakage controls must be specified before final evaluation claims.
 
 ## Immediate decisions/questions to resolve

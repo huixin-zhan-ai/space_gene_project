@@ -1,0 +1,33 @@
+target,library,pathway,target_NES,target_FDR,supporting_reference_count,supporting_references,keratin_epithelial_caution,rank_score
+osd104_aim1_residual,Reactome_2022,Formation Of beta-catenin:TCF Transactivating Complex R-HSA-201722,1.7700025510770474,0.22550994370976968,2,gse198653_oxidative;osd295_unloading_adult,False,21.77000255107705
+osd104_aim1_residual,Reactome_2022,Meiotic Recombination R-HSA-912446,1.7420398332287954,0.24612479547037186,2,gse198653_oxidative;osd295_unloading_adult,False,21.742039833228795
+osd104_aim1_residual,Reactome_2022,PRC2 Methylates Histones And DNA R-HSA-212300,1.7475429630405008,0.24712897199906278,1,gse198653_oxidative,False,11.747542963040502
+osd104_aim1_residual,Reactome_2022,Activated PKN1 Stimulates Transcription Of Androgen Receptor Regulated KLK2 And KLK3 R-HSA-5625886,1.7365437214265835,0.22922021699721312,1,gse198653_oxidative,False,11.736543721426584
+osd104_aim1_residual,Reactome_2022,Plasma Lipoprotein Clearance R-HSA-8964043,1.7239055409074713,0.23386907793668626,1,gse198653_oxidative,False,11.723905540907472
+osd104_aim1_residual,Reactome_2022,Activation Of HOX Genes During Differentiation R-HSA-5619507,1.7898882117428265,0.238845925997656,0,,False,1.7898882117428265
+osd104_aim1_residual,Reactome_2022,"Base-Excision Repair, AP Site Formation R-HSA-73929",1.778920959767164,0.24573365554908402,0,,False,1.778920959767164
+osd104_aim1_residual,Reactome_2022,Prolactin Receptor Signaling R-HSA-1170546,1.7576083047914866,0.23828977392207487,0,,False,1.7576083047914866
+osd104_aim1_residual,Reactome_2022,Collagen Degradation R-HSA-1442490,1.7390896386593229,0.23779351514694091,0,,False,1.7390896386593229
+osd104_aim1_residual,Reactome_2022,Phase 0 - Rapid Depolarisation R-HSA-5576892,1.7360982251052892,0.2166426239033011,0,,False,1.7360982251052892
+osd104_aim1_residual,Reactome_2022,Meiotic Synapsis R-HSA-1221632,1.7133612391304605,0.2494983772914795,0,,False,1.7133612391304605
+osd104_aim1_residual,Reactome_2022,Keratinization R-HSA-6805567,1.7703369669958893,0.24703419578736607,2,gse226074_hypoxia;osd295_aging_control,True,21.770336966995888
+osd104_flight,GO_Biological_Process_2023,Ribosome Biogenesis (GO:0042254),-2.143791712808506,0.013115524738512165,2,gse226074_hypoxia;osd237_radiation,False,122.14379171280851
+osd104_flight,GO_Biological_Process_2023,rRNA Processing (GO:0006364),-2.102988666590254,0.014208485133388177,2,gse226074_hypoxia;osd237_radiation,False,122.10298866659025
+osd104_flight,Reactome_2022,Cytosolic tRNA Aminoacylation R-HSA-379716,-2.0506588936972467,0.006441856219147125,2,osd237_radiation;osd295_unloading_adult,False,122.05065889369725
+osd104_flight,Reactome_2022,GSK3B And BTRC:CUL1-mediated-degradation Of NFE2L2 R-HSA-9762114,-2.0360451229517436,0.007488657854758534,2,gse226074_hypoxia;osd237_radiation,False,122.03604512295175
+osd104_flight,Reactome_2022,Negative Regulation Of NOTCH4 Signaling R-HSA-9604323,-2.0322679307218725,0.005797670597232412,2,gse226074_hypoxia;osd237_radiation,False,122.03226793072187
+osd104_flight,Reactome_2022,rRNA Modification In Nucleus And Cytosol R-HSA-6790901,-1.99523001520398,0.004638136477785931,2,gse226074_hypoxia;osd237_radiation,False,121.99523001520399
+osd104_flight,Reactome_2022,Role Of GTSE1 In G2/M Progression After G2 Checkpoint R-HSA-8852276,-1.9898481883587822,0.005012569370523858,2,gse226074_hypoxia;osd237_radiation,False,121.98984818835878
+osd104_flight,Reactome_2022,Vpu Mediated Degradation Of CD4 R-HSA-180534,-1.9703881639757563,0.005958717002711091,2,gse226074_hypoxia;osd237_radiation,False,121.97038816397576
+osd104_flight,Reactome_2022,Vif-mediated Degradation Of APOBEC3G R-HSA-180585,-1.956070943688438,0.006763949030104482,2,gse226074_hypoxia;osd237_radiation,False,121.95607094368845
+osd104_flight,Reactome_2022,Regulation Of Activated PAK-2p34 By Proteasome Mediated Degradation R-HSA-211733,-1.9538113069067047,0.006579895995271707,2,gse226074_hypoxia;osd237_radiation,False,121.9538113069067
+osd104_flight,Reactome_2022,Regulation Of Ornithine Decarboxylase (ODC) R-HSA-350562,-1.936894986738873,0.007940287991861783,2,gse226074_hypoxia;osd237_radiation,False,121.93689498673888
+osd104_flight,Reactome_2022,SCF-beta-TrCP Mediated Degradation Of Emi1 R-HSA-174113,-1.93611656272065,0.007770489064346219,2,gse226074_hypoxia;osd237_radiation,False,121.93611656272066
+osd104_flight,GO_Biological_Process_2023,Ribonucleoprotein Complex Biogenesis (GO:0022613),-1.9199605822537122,0.03683276530732166,2,gse226074_hypoxia;osd237_radiation,False,121.91996058225371
+osd104_flight,Reactome_2022,rRNA Processing R-HSA-72312,-1.9198940009212127,0.01010875899004626,2,gse226074_hypoxia;osd237_radiation,False,121.91989400092122
+osd104_flight,Reactome_2022,Autodegradation Of E3 Ubiquitin Ligase COP1 R-HSA-349425,-1.9039736786047505,0.012112990354932008,2,gse226074_hypoxia;osd237_radiation,False,121.90397367860476
+osd104_flight,Reactome_2022,rRNA Processing In Nucleus And Cytosol R-HSA-8868773,-1.90220542816837,0.01172417831884777,2,gse226074_hypoxia;osd237_radiation,False,121.90220542816837
+osd104_flight,GO_Biological_Process_2023,Ribosome Assembly (GO:0042255),-1.8912020909866412,0.03876366200493595,2,gse226074_hypoxia;osd237_radiation,False,121.89120209098664
+osd104_flight,GO_Biological_Process_2023,Ribosomal Small Subunit Biogenesis (GO:0042274),-1.885885587962494,0.03938072922787637,2,gse226074_hypoxia;osd237_radiation,False,121.88588558796249
+osd104_flight,Reactome_2022,Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226,-1.878208984612901,0.014209976954001013,2,gse226074_hypoxia;osd237_radiation,False,121.8782089846129
+osd104_flight,GO_Biological_Process_2023,rRNA Metabolic Process (GO:0016072),-1.8627006236862613,0.049881498021702504,2,gse226074_hypoxia;osd237_radiation,False,121.86270062368627

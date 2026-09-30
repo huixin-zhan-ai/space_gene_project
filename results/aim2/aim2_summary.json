@@ -1,0 +1,14 @@
+{
+  "status": "recommended_reference_panel_complete_descriptive_context",
+  "validated_references": [
+    "osd295_unloading_adult",
+    "osd295_aging_control",
+    "osd237_radiation",
+    "gse226074_hypoxia",
+    "gse198653_oxidative"
+  ],
+  "flight_joint_weighted_r2": 0.21523141266127355,
+  "gsea_permutations": 1000,
+  "gene_bootstrap_iterations": 1000,
+  "seed": 42
+}

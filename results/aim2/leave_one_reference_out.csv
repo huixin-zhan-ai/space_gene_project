@@ -1,0 +1,13 @@
+target,omitted_reference,weighted_model_r2,delta_r2_from_full
+Log2fc_(Space Flight)v(Ground Control),none,0.21523141266127355,0.0
+Log2fc_(Space Flight)v(Ground Control),osd295_unloading_adult,0.0920702017576226,-0.12316121090365095
+Log2fc_(Space Flight)v(Ground Control),osd295_aging_control,0.10082946576570506,-0.11440194689556848
+Log2fc_(Space Flight)v(Ground Control),osd237_radiation,0.21505322635944768,-0.0001781863018258667
+Log2fc_(Space Flight)v(Ground Control),gse226074_hypoxia,0.20501890754502683,-0.010212505116246717
+Log2fc_(Space Flight)v(Ground Control),gse198653_oxidative,0.19776907837571822,-0.017462334285555325
+residual,none,0.20118479836114078,0.0
+residual,osd295_unloading_adult,0.09137790638367771,-0.10980689197746307
+residual,osd295_aging_control,0.08427390707955529,-0.1169108912815855
+residual,osd237_radiation,0.2009961815861031,-0.0001886167750376755
+residual,gse226074_hypoxia,0.1878244268700845,-0.013360371491056289
+residual,gse198653_oxidative,0.19119788937969417,-0.009986908981446607

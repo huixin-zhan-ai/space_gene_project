@@ -25,8 +25,12 @@ ROOT = Path(__file__).resolve().parents[1]
 API_TEMPLATE = "https://visualization.osdr.nasa.gov/biodata/api/v2/dataset/{accession}/files/"
 DATASETS = {
     "OSD-104": ROOT / "data" / "osd104" / "processed",
+    "OSD-295": ROOT / "data" / "aim2" / "osd295" / "processed",
+    "OSD-237": ROOT / "data" / "aim2" / "osd237" / "processed",
     "OSD-792": ROOT / "data" / "osd792" / "processed",
+    "OSD-935": ROOT / "data" / "aim2" / "osd935" / "processed",
 }
+DEFAULT_DATASETS = ("OSD-104", "OSD-792")
 
 # Exact suffixes keep similarly named rRNArm and per-sample files out.
 REQUIRED_SUFFIXES = (
@@ -168,7 +172,7 @@ def parse_args() -> argparse.Namespace:
         "--dataset",
         action="append",
         choices=sorted(DATASETS),
-        help="Dataset to process; repeat to select both. Defaults to OSD-104 and OSD-792.",
+        help="Dataset to process; repeat as needed. Defaults to the Aim 1 datasets OSD-104 and OSD-792.",
     )
     parser.add_argument("--list", action="store_true", help="List selected files without downloading.")
     parser.add_argument("--overwrite", action="store_true", help="Replace files already present locally.")
@@ -177,7 +181,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    accessions = args.dataset or list(DATASETS)
+    accessions = args.dataset or list(DEFAULT_DATASETS)
     successes = [process_dataset(accession, args.list, args.overwrite) for accession in accessions]
     return 0 if all(successes) else 1
 
