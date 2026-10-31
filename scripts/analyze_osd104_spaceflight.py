@@ -369,17 +369,7 @@ def main() -> None:
     make_volcano_plot(deseq_summary)
     make_heatmap(log_expression, sample_table, deseq_summary)
     summary_metrics = write_output_tables(deseq_summary, ttest_results)
-    write_markdown_report(
-        sample_table=sample_table,
-        pca_table=pca_table,
-        explained_variance_ratio=explained_variance_ratio,
-        deseq_summary=deseq_summary,
-        ttest_results=ttest_results,
-        summary_metrics=summary_metrics,
-    )
-
     print("Analysis complete.")
-    print(f"Summary markdown: {DOCS_DIR / 'OSD-104_spaceflight_summary.md'}")
     print(f"Figures directory: {FIGURES_DIR}")
     print(f"Results directory: {RESULTS_DIR}")
 

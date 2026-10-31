@@ -1,0 +1,34 @@
+.venv/
+.r-env
+tools/micromamba/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local proposal PDFs can include budget/personnel material.
+*proposal*.pdf
+
+# Local planning, draft, and historical narrative documents.
+docs/internal/
+docs/*_DRAFT.md
+docs/*_NOTES.md
+docs/*_METHODS_PLAN.md
+docs/PROJECT_CONTEXT.md
+docs/AIM1_DISENTANGLEMENT_ATLAS.md
+docs/AIM1_PI_BRIEF.md
+docs/AIM2_CONTEXTUALIZATION_ANALYSIS.md
+docs/AIM3_BULKFORMER_FEASIBILITY.md
+docs/OSD-104_spaceflight_summary.md
+docs/disentanglement_baseline_summary.md
+docs/pathway_disentanglement_summary.md
+
+# Public source datasets are reproducibly downloaded and are too large for Git.
+# Keep data/README.md and the frozen, checksum-tracked Aim 1 references.
+data/osd104/
+data/osd792/
+data/osd545/
+data/aim2/
+data/aim3/
+
+# Third-party foundation-model source and pretrained weights are acquired by script.
+tools/bulkformer-latest/

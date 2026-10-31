@@ -1,0 +1,119 @@
+{
+  "primary_feasibility_result": "Frozen BulkFormer embeddings matched the gene-space OSD-792 LOO classification result.",
+  "effect_similarity": [
+    {
+      "reference_effect": "OSD-792 radiation",
+      "comparison_effect": "OSD-545 radiation",
+      "cosine_similarity": -0.09100745238801651
+    },
+    {
+      "reference_effect": "OSD-792 radiation",
+      "comparison_effect": "OSD-104 flight-ground",
+      "cosine_similarity": -0.03725466143287875
+    },
+    {
+      "reference_effect": "OSD-792 microgravity",
+      "comparison_effect": "OSD-545 microgravity",
+      "cosine_similarity": 0.09382296915394683
+    },
+    {
+      "reference_effect": "OSD-792 microgravity",
+      "comparison_effect": "OSD-104 flight-ground",
+      "cosine_similarity": 0.1557666346206516
+    },
+    {
+      "reference_effect": "OSD-792 interaction",
+      "comparison_effect": "OSD-545 interaction",
+      "cosine_similarity": 0.020556052992645124
+    },
+    {
+      "reference_effect": "OSD-792 interaction",
+      "comparison_effect": "OSD-104 flight-ground",
+      "cosine_similarity": -0.05238981426622159
+    }
+  ],
+  "osd104_transfer": [
+    {
+      "feature_space": "gene",
+      "probe": "radiation",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-104",
+      "selected_features": 500,
+      "flight_auc": 0.02777777777777777,
+      "ground_mean_score": -27.79764151782994,
+      "flight_mean_score": -36.3879597520029,
+      "flight_minus_ground": -8.590318234172958,
+      "mannwhitney_pvalue_two_sided": 0.004329004329004329,
+      "interpretation": "descriptive transfer; OSD-104 flight combines multiple spaceflight exposures"
+    },
+    {
+      "feature_space": "gene",
+      "probe": "microgravity",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-104",
+      "selected_features": 500,
+      "flight_auc": 0.6944444444444445,
+      "ground_mean_score": -25.313741260358807,
+      "flight_mean_score": -23.84867911645743,
+      "flight_minus_ground": 1.4650621439013776,
+      "mannwhitney_pvalue_two_sided": 0.30952380952380953,
+      "interpretation": "descriptive transfer; OSD-104 flight combines multiple spaceflight exposures"
+    },
+    {
+      "feature_space": "embedding",
+      "probe": "radiation",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-104",
+      "selected_features": 768,
+      "flight_auc": 0.11111111111111112,
+      "ground_mean_score": 26.166071561400784,
+      "flight_mean_score": 20.765162454473373,
+      "flight_minus_ground": -5.400909106927411,
+      "mannwhitney_pvalue_two_sided": 0.025974025974025976,
+      "interpretation": "descriptive transfer; OSD-104 flight combines multiple spaceflight exposures"
+    },
+    {
+      "feature_space": "embedding",
+      "probe": "microgravity",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-104",
+      "selected_features": 768,
+      "flight_auc": 0.9444444444444444,
+      "ground_mean_score": 11.264371944225644,
+      "flight_mean_score": 16.76183064273344,
+      "flight_minus_ground": 5.497458698507796,
+      "mannwhitney_pvalue_two_sided": 0.008658008658008658,
+      "interpretation": "descriptive transfer; OSD-104 flight combines multiple spaceflight exposures"
+    }
+  ],
+  "osd545_transfer": [
+    {
+      "feature_space": "embedding",
+      "probe": "radiation",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-545",
+      "n_samples": 4,
+      "descriptive_auc": 0.0,
+      "interpretation": "descriptive only: one microarray per factorial condition; no inferential claim"
+    },
+    {
+      "feature_space": "embedding",
+      "probe": "microgravity",
+      "train_dataset": "OSD-792",
+      "test_dataset": "OSD-545",
+      "n_samples": 4,
+      "descriptive_auc": 0.5,
+      "interpretation": "descriptive only: one microarray per factorial condition; no inferential claim"
+    }
+  ],
+  "osd792_factorial_fdr05_dimensions": {
+    "microgravity": 146,
+    "radiation": 8
+  },
+  "limitations": [
+    "All datasets are below the model authors' recommended 90% vocabulary coverage.",
+    "Mouse RNA-seq required one-to-one human ortholog projection.",
+    "OSD-545 is cross-modality microarray data with one sample per condition and is descriptive only.",
+    "OSD-104 flight is not a pure microgravity intervention and transfer is descriptive."
+  ]
+}

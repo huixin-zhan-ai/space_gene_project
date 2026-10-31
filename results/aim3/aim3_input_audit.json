@@ -1,0 +1,9 @@
+{
+  "model": "bulkformer-latest",
+  "checkpoint": "v1plus-stage1-epoch17-update126055",
+  "source_commit": "3a8407a7ab6b9b6c2f11929d5d53fb561123dc79",
+  "vocabulary_genes": 19973,
+  "ortholog_pairs_used": 15665,
+  "official_recommended_max_missing_fraction": 0.1,
+  "datasets_meeting_guidance": []
+}

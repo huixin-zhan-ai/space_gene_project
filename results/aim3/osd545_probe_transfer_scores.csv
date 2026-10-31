@@ -1,0 +1,9 @@
+probe,sample,radiation,microgravity,condition,decision_score,interpretation
+radiation,GSM4062068,0,0,control,29.15331898124844,descriptive only: one microarray per factorial condition
+radiation,GSM4062069,1,0,radiation,26.82775807440636,descriptive only: one microarray per factorial condition
+radiation,GSM4062070,0,1,microgravity,28.58997206371886,descriptive only: one microarray per factorial condition
+radiation,GSM4062071,1,1,combined,26.785413985811612,descriptive only: one microarray per factorial condition
+microgravity,GSM4062068,0,0,control,89.16622029420373,descriptive only: one microarray per factorial condition
+microgravity,GSM4062069,1,0,radiation,91.4179164705282,descriptive only: one microarray per factorial condition
+microgravity,GSM4062070,0,1,microgravity,89.419679680189,descriptive only: one microarray per factorial condition
+microgravity,GSM4062071,1,1,combined,90.88229020077921,descriptive only: one microarray per factorial condition

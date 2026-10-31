@@ -1,0 +1,7 @@
+reference_effect,comparison_effect,cosine_similarity
+OSD-792 radiation,OSD-545 radiation,-0.09100745238801651
+OSD-792 radiation,OSD-104 flight-ground,-0.03725466143287875
+OSD-792 microgravity,OSD-545 microgravity,0.09382296915394683
+OSD-792 microgravity,OSD-104 flight-ground,0.1557666346206516
+OSD-792 interaction,OSD-545 interaction,0.020556052992645124
+OSD-792 interaction,OSD-104 flight-ground,-0.05238981426622159

@@ -575,8 +575,6 @@ def main() -> None:
     sensitivity.to_csv(RESULTS / "sensitivity_analysis.csv", index=False)
     leaveout.to_csv(RESULTS / "leave_one_reference_out.csv", index=False)
     make_figures(similarity, flight_coefficients, pathways)
-    write_report(similarity, flight_coefficients, pathways, biomarkers, pathway_hits, gene_hits, sensitivity, leaveout)
-    update_readme_findings(similarity, flight_coefficients, pathway_hits, gene_hits, sensitivity)
     summary = {
         "status": "recommended_reference_panel_complete_descriptive_context",
         "validated_references": list(REFERENCE_LABELS),
@@ -586,7 +584,7 @@ def main() -> None:
         "seed": SEED,
     }
     (RESULTS / "aim2_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    print(f"Aim 2 analysis complete: {DOCS / 'AIM2_CONTEXTUALIZATION_ANALYSIS.md'}")
+    print(f"Aim 2 analysis complete. Results: {RESULTS}")
 
 
 if __name__ == "__main__":

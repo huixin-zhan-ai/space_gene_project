@@ -1,6 +1,6 @@
 # Data Inventory
 
-Last inventoried: 2026-08-27
+Last inventoried: 2026-10-30
 
 Data files are organized by study. Original downloaded archives are retained under each study's `source_archive/` directory; extracted files are kept separately so provenance is not lost.
 
@@ -59,4 +59,4 @@ The extracted data directory currently contains both compressed and decompressed
 - GSE136939 has its raw CEL/CHP files, normalized series matrix, sample metadata, and GPL17586 annotation. It is locally complete for descriptive supportive analysis, subject to its one-array-per-condition limitation.
 - GEO records that the series matrix was normalized from raw data with Affymetrix Expression Console. The canonical Aim 1 workflow additionally applies between-array quantile normalization and records the pre/post distribution statistics in `results/aim1/osd545_normalization_summary.csv`.
 - Aim 2 inputs live under ignored `data/aim2/`. OSD-295 and OSD-237 are reproducibly acquired with `scripts/download_osdr_processed.py --dataset ACCESSION`. Official GEO raw-count archives and family SOFT records for GSE226074 and GSE198653 are prepared by `scripts/prepare_aim2_geo.py`; their validated contrasts contain 4+4 gastrocnemius and 3+3 C2C12 samples, respectively. OSD-935 was audited and excluded because unloading, X-ray exposure, and corticosterone are completely confounded; OSD-337 was excluded because it profiles miRNAs rather than mRNA genes.
-- Aim 3 BulkFormer model assets have not yet been assembled.
+- Aim 3 model assets are reproducibly assembled under ignored `data/aim3/` by `scripts/download_bulkformer_latest.py`, which verifies the official six-file release against published SHA-256 hashes. `scripts/prepare_aim3_inputs.py` rebuilds the ignored model-aligned matrices. The pinned upstream inference source is cloned under ignored `tools/bulkformer-latest/`; derived embeddings, audits, metrics, and figures remain public outputs under `results/aim3/` and `figures/aim3/`.

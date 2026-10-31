@@ -1,0 +1,47 @@
+{
+  "model": "bulkformer-latest",
+  "checkpoint": "v1plus-stage1-epoch17-update126055",
+  "source_commit": "3a8407a7ab6b9b6c2f11929d5d53fb561123dc79",
+  "load_seconds": 2.689362634002464,
+  "torch_version": "2.5.1+cpu",
+  "torch_threads": 4,
+  "runs": [
+    {
+      "dataset": "OSD792",
+      "samples": 12,
+      "embedding_dimensions": 768,
+      "globally_missing_genes": 4323,
+      "coverage_fraction": 0.7835578030340961,
+      "inference_seconds": 400.3367344779981,
+      "seconds_per_sample": 33.36139453983318,
+      "device": "cpu",
+      "precision": "fp32",
+      "resident_memory_gib_after": 0.8254280090332031
+    },
+    {
+      "dataset": "OSD104",
+      "samples": 12,
+      "embedding_dimensions": 768,
+      "globally_missing_genes": 4323,
+      "coverage_fraction": 0.7835578030340961,
+      "inference_seconds": 409.3406358020002,
+      "seconds_per_sample": 34.111719650166684,
+      "device": "cpu",
+      "precision": "fp32",
+      "resident_memory_gib_after": 0.8385467529296875
+    },
+    {
+      "dataset": "OSD545",
+      "samples": 4,
+      "embedding_dimensions": 768,
+      "globally_missing_genes": 2429,
+      "coverage_fraction": 0.8783858208581585,
+      "inference_seconds": 142.39517318799335,
+      "seconds_per_sample": 35.59879329699834,
+      "device": "cpu",
+      "precision": "fp32",
+      "resident_memory_gib_after": 0.843963623046875
+    }
+  ],
+  "interpretation_note": "OSD-792 and OSD-104 are mouse RNA-seq projected through strict one-to-one orthologs; OSD-545 is a human microarray and is descriptive cross-modality support only."
+}

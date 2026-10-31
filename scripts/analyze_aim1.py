@@ -636,7 +636,6 @@ def main() -> None:
 
     make_figures(atlas, decomposition, pathway_comparison)
     make_osd545_support_figures(gene_comparison545, consensus)
-    write_report(atlas, decomposition, pathway_comparison, mapped545, gene_comparison545, consensus)
     summary = {
         "gene_classifications": atlas["atlas_classification"].value_counts().to_dict(),
         "weighted_decomposition_r2": float(decomposition["weighted_model_r2"].iloc[0]),
@@ -662,7 +661,7 @@ def main() -> None:
         "seed": SEED,
     }
     (RESULTS / "aim1_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    print(f"Aim 1 complete. Report: {DOCS / 'AIM1_DISENTANGLEMENT_ATLAS.md'}")
+    print(f"Aim 1 analysis complete. Results: {RESULTS}")
 
 
 if __name__ == "__main__":

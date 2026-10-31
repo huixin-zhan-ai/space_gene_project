@@ -1,0 +1,4 @@
+dataset,samples,model_vocabulary_genes,available_genes_min,available_genes_max,coverage_fraction_min,coverage_fraction_max,meets_official_90pct_guidance,source_modality,mapping
+OSD792,12,19973,15650,15650,0.7835578030340961,0.7835578030340961,False,mouse bulk RNA-seq counts,high-confidence one-to-one mouse-to-human Ensembl orthologs
+OSD104,12,19973,15650,15650,0.7835578030340961,0.7835578030340961,False,mouse bulk RNA-seq counts,high-confidence one-to-one mouse-to-human Ensembl orthologs
+OSD545,4,19973,17544,17544,0.8783858208581585,0.8783858208581585,False,human microarray log expression,unique human gene symbols mapped to BulkFormer Ensembl vocabulary

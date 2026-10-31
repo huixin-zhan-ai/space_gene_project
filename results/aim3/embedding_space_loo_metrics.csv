@@ -1,0 +1,9 @@
+feature_space,target,metric,observed,permutation_pvalue,null_mean,null_sd,n_samples,n_features,outer_cv
+embedding,radiation,accuracy,1.0,0.008991008991008992,0.49783333333333335,0.1912057608345252,12,768,leave-one-out
+embedding,radiation,balanced_accuracy,1.0,0.008991008991008992,0.4978333333333333,0.19120576083452517,12,768,leave-one-out
+embedding,radiation,roc_auc,1.0,0.02097902097902098,0.5063333333333334,0.225513689885027,12,768,leave-one-out
+embedding,radiation,matthews_correlation,1.0,0.008991008991008992,-0.0037834948238747437,0.38868297883706426,12,768,leave-one-out
+embedding,microgravity,accuracy,1.0,0.004995004995004995,0.49825,0.1887769607435564,12,768,leave-one-out
+embedding,microgravity,balanced_accuracy,1.0,0.004995004995004995,0.49825,0.1887769607435564,12,768,leave-one-out
+embedding,microgravity,roc_auc,1.0,0.015984015984015984,0.5085833333333334,0.22954565767156096,12,768,leave-one-out
+embedding,microgravity,matthews_correlation,1.0,0.004995004995004995,-0.002471245846214467,0.3837206422655225,12,768,leave-one-out
